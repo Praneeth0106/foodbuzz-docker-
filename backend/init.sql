@@ -1,0 +1,6 @@
+CREATE TABLE donations(
+
+id INT AUTO_INCREMENT PRIMARY KEY,
+food VARCHAR(255)
+
+);
